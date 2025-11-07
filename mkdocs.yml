@@ -1,0 +1,41 @@
+site_name: 公考笔记
+
+nav:
+  - 首页: index.md
+  - 政治理论:
+    - 马克思主义: 01政治理论/马克思主义.md
+  - 常识判断:
+    - 地理国情: 02常识判断/地理国情.md
+    - 法律常识: 02常识判断/法律常识.md
+    - 经济常识: 02常识判断/经济常识.md
+    - 科技常识: 02常识判断/科技常识.md
+    - 人文常识: 02常识判断/人文常识.md
+  - 言语理解:
+    - 积累: 03言语理解/积累.md
+    - 言语笔记: 03言语理解/言语笔记.md
+  - 数量关系:
+    - 数量: 04数量关系/数量.md
+  - 判断推理:
+    - 逻辑: 05判断推理/逻辑.md
+    - 图推笔记: 05判断推理/图推笔记.md
+  - 资料分析:
+    - 未命名: 06资料分析/未命名.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.caret:
+      insert: false
+  - pymdownx.mark
